@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-03",
-  "report_time": "8:12 AM PST",
-  "report_time_iso": "2026-12-03T16:12:23Z",
-  "current_active_fires": 46,
-  "current_acres_burned": 167113.61,
-  "current_report_time": "8:12 AM PST",
-  "current_report_time_iso": "2026-12-03T16:12:23Z",
+  "last_updated": "2026-12-04",
+  "report_time": "8:11 AM PST",
+  "report_time_iso": "2026-12-04T16:11:33Z",
+  "current_active_fires": 45,
+  "current_acres_burned": 96580.71,
+  "current_report_time": "8:11 AM PST",
+  "current_report_time_iso": "2026-12-04T16:11:33Z",
   "change_vs_prior_morning": {
-    "prior_date": "2026-12-02",
+    "prior_date": "2026-12-03",
     "active_large_fires": {
-      "current": 3,
+      "current": 1,
       "prior": 3,
-      "delta": 0,
-      "pct": 0.0
+      "delta": -2,
+      "pct": -66.7
     },
     "active_evac_fires": {
       "current": 0,
@@ -39,10 +39,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 44,
-      "delta": 2,
-      "pct": 4.5
+      "current": 45,
+      "prior": 46,
+      "delta": -1,
+      "pct": -2.2
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -58,12 +58,12 @@
     }
   },
   "change_vs_7d_ago": {
-    "prior_date": "2026-11-26",
+    "prior_date": "2026-11-27",
     "active_large_fires": {
-      "current": 3,
+      "current": 1,
       "prior": 4,
-      "delta": -1,
-      "pct": -25.0
+      "delta": -3,
+      "pct": -75.0
     },
     "active_evac_fires": {
       "current": 0,
@@ -90,10 +90,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 62,
-      "delta": -16,
-      "pct": -25.8
+      "current": 45,
+      "prior": 37,
+      "delta": 8,
+      "pct": 21.6
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -109,12 +109,12 @@
     }
   },
   "change_vs_30d_ago": {
-    "prior_date": "2026-11-03",
+    "prior_date": "2026-11-04",
     "active_large_fires": {
-      "current": 3,
+      "current": 1,
       "prior": 6,
-      "delta": -3,
-      "pct": -50.0
+      "delta": -5,
+      "pct": -83.3
     },
     "active_evac_fires": {
       "current": 0,
@@ -141,10 +141,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 39,
-      "delta": 7,
-      "pct": 17.9
+      "current": 45,
+      "prior": 44,
+      "delta": 1,
+      "pct": 2.3
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -162,7 +162,6 @@
   "trend_history": {
     "active_large_fires": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -192,10 +191,10 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
-        6,
         6,
         6,
         6,
@@ -225,12 +224,12 @@
         4,
         4,
         3,
-        3
+        3,
+        1
       ]
     },
     "active_evac_fires": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -260,18 +259,19 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         0,
         0,
         0,
         0,
+        1,
+        1,
+        1,
+        1,
         0,
-        1,
-        1,
-        1,
-        1,
         0,
         0,
         0,
@@ -298,7 +298,6 @@
     },
     "evac_addresses_l1": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -328,7 +327,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         0,
@@ -336,10 +336,10 @@
         0,
         0,
         0,
+        260,
+        260,
+        260,
         0,
-        260,
-        260,
-        260,
         0,
         0,
         0,
@@ -366,7 +366,6 @@
     },
     "evac_addresses_l2": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -396,15 +395,16 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         0,
         0,
         0,
         0,
-        0,
         260,
+        0,
         0,
         0,
         0,
@@ -434,7 +434,6 @@
     },
     "evac_addresses_l3": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -464,7 +463,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         0,
@@ -502,7 +502,6 @@
     },
     "active_fires": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -532,10 +531,10 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
-        39,
         44,
         51,
         62,
@@ -565,12 +564,12 @@
         19,
         27,
         44,
-        46
+        46,
+        45
       ]
     },
     "total_acres_ytd": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -600,10 +599,10 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
-        2131806,
         2131806,
         2131806,
         2131806,
@@ -633,12 +632,12 @@
         2132049,
         2132049,
         2132049,
+        2132049,
         2132048.9
       ]
     },
     "structures_lost": {
       "dates": [
-        "2026-11-03",
         "2026-11-04",
         "2026-11-05",
         "2026-11-06",
@@ -668,7 +667,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "values": [
         207,
@@ -680,7 +680,7 @@
         207,
         207,
         207,
-        207,
+        217,
         217,
         217,
         217,
@@ -706,12 +706,12 @@
     }
   },
   "exec_summary": {
-    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning. Total acres burned by large fires this season stands at 2,132,049, down 0 acres (0.0%) since yesterday morning.",
+    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning. Total acres burned by large fires this season stands at 2,132,049, down 0 acres (0.0%) since yesterday morning. The number of active large fires is down 67% (3 \u2192 1) since yesterday morning.",
     "losses": "This season has recorded 2 fatalities and 217 structures destroyed so far. Structure loss is unchanged since yesterday morning.",
     "has_loss": true,
     "closing": "Full details, county-by-county, are in the sections below."
   },
-  "active_large_fires": 3,
+  "active_large_fires": 1,
   "total_large_fire_acres": 2132048.9,
   "structures_lost": 217,
   "evac_triggering_fires": 0,
@@ -724,7 +724,7 @@
   "evac_addresses_l2": 0,
   "evac_addresses_l3": 0,
   "evac_data_as_of": "7:45 AM PST",
-  "evac_data_as_of_iso": "2026-12-03T15:45:07Z",
+  "evac_data_as_of_iso": "2026-12-04T15:45:04Z",
   "struct_loss": {
     "oregon_totals": {
       "res_threatened": 0,
@@ -1288,7 +1288,7 @@
           "name": "Hagen",
           "acres": 61380,
           "acres_total": null,
-          "status": "Active",
+          "status": "Contained",
           "res": 0,
           "comm": 0,
           "other": 0,
@@ -1428,7 +1428,7 @@
           "name": "INC 302",
           "acres": 9656,
           "acres_total": null,
-          "status": "Active",
+          "status": "Contained",
           "res": 0,
           "comm": 0,
           "other": 0,
@@ -1799,17 +1799,17 @@
   ],
   "county_acres_map": {
     "Wasco": 97676.0,
-    "Umatilla": 77328.0,
-    "Wallowa": 18050.0,
     "Malheur": 270899.7,
     "Harney": 537775.0,
     "Baker": 119278.0,
     "Wheeler": 447594.6,
     "Jefferson": 206703.0,
+    "Umatilla": 77328.0,
     "Klamath": 55381.0,
     "Crook": 47654.0,
     "Jackson": 16212.0,
     "Clackamas": 14193.0,
+    "Wallowa": 18050.0,
     "Grant": 9683.0,
     "Douglas": 3615.0,
     "Deschutes": 2918.5,
@@ -1826,15 +1826,6 @@
       "destroyed": 35,
       "fires": [
         "Grasshopper"
-      ]
-    },
-    "Umatilla": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 49,
-      "fires": [
-        "Lower Dry Creek Mutual Aid",
-        "North Cayuse"
       ]
     },
     "Harney": {
@@ -1873,6 +1864,15 @@
         "0494 AKAWA BUTTE",
         "BREWER",
         "Bench"
+      ]
+    },
+    "Umatilla": {
+      "threatened": 0,
+      "damaged": 0,
+      "destroyed": 49,
+      "fires": [
+        "Lower Dry Creek Mutual Aid",
+        "North Cayuse"
       ]
     },
     "Klamath": {
@@ -3437,6 +3437,11 @@
       "date": "2026-12-03",
       "active_fires": 46,
       "acres_burned": 167113.61
+    },
+    {
+      "date": "2026-12-04",
+      "active_fires": 45,
+      "acres_burned": 96580.71
     }
   ],
   "historical_seasons": [
@@ -3979,36 +3984,6 @@
       "cpx_total_acres": null
     },
     {
-      "name": "Hagen",
-      "county": "Umatilla",
-      "lat": 45.707,
-      "lon": -118.269,
-      "status": "Active",
-      "triggered_evacuation": true,
-      "acres": 61380.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "INC 302",
-      "county": "Wallowa",
-      "lat": 45.975728,
-      "lon": -118.007951,
-      "status": "Active",
-      "triggered_evacuation": true,
-      "acres": 9656.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
       "name": "BIG GRASS",
       "county": "Malheur",
       "lat": 42.6292,
@@ -4154,6 +4129,21 @@
       "structures_lost_res": 6,
       "structures_lost_comm": 0,
       "structures_lost_other": 7,
+      "structures_lost_unc": 0,
+      "cpx_name": null,
+      "cpx_total_acres": null
+    },
+    {
+      "name": "Hagen",
+      "county": "Umatilla",
+      "lat": 45.707,
+      "lon": -118.269,
+      "status": "Contained",
+      "triggered_evacuation": true,
+      "acres": 61380.0,
+      "structures_lost_res": 0,
+      "structures_lost_comm": 0,
+      "structures_lost_other": 0,
       "structures_lost_unc": 0,
       "cpx_name": null,
       "cpx_total_acres": null
@@ -4427,6 +4417,21 @@
       "structures_lost_unc": 0,
       "cpx_name": "HAY CREEK COMPLEX",
       "cpx_total_acres": 200292.0
+    },
+    {
+      "name": "INC 302",
+      "county": "Wallowa",
+      "lat": 45.975728,
+      "lon": -118.007951,
+      "status": "Contained",
+      "triggered_evacuation": true,
+      "acres": 9656.0,
+      "structures_lost_res": 0,
+      "structures_lost_comm": 0,
+      "structures_lost_other": 0,
+      "structures_lost_unc": 0,
+      "cpx_name": null,
+      "cpx_total_acres": null
     },
     {
       "name": "0485",
