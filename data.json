@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "report_time": "8:11 AM PST",
-  "report_time_iso": "2026-12-09T16:11:14Z",
-  "current_active_fires": 45,
-  "current_acres_burned": 2570.4,
+  "report_time_iso": "2026-12-10T16:11:29Z",
+  "current_active_fires": 57,
+  "current_acres_burned": 2954.55,
   "current_report_time": "8:11 AM PST",
-  "current_report_time_iso": "2026-12-09T16:11:14Z",
+  "current_report_time_iso": "2026-12-10T16:11:29Z",
   "change_vs_prior_morning": {
-    "prior_date": "2026-12-08",
+    "prior_date": "2026-12-09",
     "active_large_fires": {
       "current": 0,
-      "prior": 1,
-      "delta": -1,
-      "pct": -100.0
+      "prior": 0,
+      "delta": 0,
+      "pct": 0.0
     },
     "active_evac_fires": {
       "current": 0,
@@ -39,10 +39,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 45,
-      "prior": 33,
+      "current": 57,
+      "prior": 45,
       "delta": 12,
-      "pct": 36.4
+      "pct": 26.7
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -58,7 +58,7 @@
     }
   },
   "change_vs_7d_ago": {
-    "prior_date": "2026-12-02",
+    "prior_date": "2026-12-03",
     "active_large_fires": {
       "current": 0,
       "prior": 3,
@@ -90,10 +90,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 45,
-      "prior": 44,
-      "delta": 1,
-      "pct": 2.3
+      "current": 57,
+      "prior": 46,
+      "delta": 11,
+      "pct": 23.9
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -109,7 +109,7 @@
     }
   },
   "change_vs_30d_ago": {
-    "prior_date": "2026-11-09",
+    "prior_date": "2026-11-10",
     "active_large_fires": {
       "current": 0,
       "prior": 7,
@@ -141,10 +141,10 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 45,
-      "prior": 22,
-      "delta": 23,
-      "pct": 104.5
+      "current": 57,
+      "prior": 52,
+      "delta": 5,
+      "pct": 9.6
     },
     "total_acres_ytd": {
       "current": 2132048.9,
@@ -162,7 +162,6 @@
   "trend_history": {
     "active_large_fires": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -192,12 +191,12 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         7,
         7,
-        7,
         6,
         6,
         6,
@@ -225,12 +224,12 @@
         1,
         1,
         1,
+        0,
         0
       ]
     },
     "active_evac_fires": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -260,12 +259,13 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -298,7 +298,6 @@
     },
     "evac_addresses_l1": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -328,12 +327,13 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         260,
         260,
-        260,
+        0,
         0,
         0,
         0,
@@ -366,7 +366,6 @@
     },
     "evac_addresses_l2": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -396,7 +395,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         0,
@@ -434,7 +434,6 @@
     },
     "evac_addresses_l3": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -464,7 +463,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         0,
@@ -502,7 +502,6 @@
     },
     "active_fires": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -532,10 +531,10 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
-        22,
         52,
         58,
         57,
@@ -565,12 +564,12 @@
         26,
         16,
         33,
-        45
+        45,
+        57
       ]
     },
     "total_acres_ytd": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -600,7 +599,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         2132049,
@@ -638,7 +638,6 @@
     },
     "structures_lost": {
       "dates": [
-        "2026-11-09",
         "2026-11-10",
         "2026-11-11",
         "2026-11-12",
@@ -668,13 +667,14 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "values": [
         207,
         207,
         207,
-        207,
+        217,
         217,
         217,
         217,
@@ -706,7 +706,7 @@
     }
   },
   "exec_summary": {
-    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning. Total acres burned by large fires this season stands at 2,132,049, down 0 acres (0.0%) since yesterday morning. The number of active fires statewide is up 36% (33 \u2192 45) since yesterday morning. The number of active large fires is down 100% (1 \u2192 0) since yesterday morning.",
+    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning. Total acres burned by large fires this season stands at 2,132,049, down 0 acres (0.0%) since yesterday morning. The number of active fires statewide is up 27% (45 \u2192 57) since yesterday morning.",
     "losses": "This season has recorded 2 fatalities and 217 structures destroyed so far. Structure loss is unchanged since yesterday morning.",
     "has_loss": true,
     "closing": "Full details, county-by-county, are in the sections below."
@@ -724,7 +724,7 @@
   "evac_addresses_l2": 0,
   "evac_addresses_l3": 0,
   "evac_data_as_of": "7:45 AM PST",
-  "evac_data_as_of_iso": "2026-12-09T15:45:07Z",
+  "evac_data_as_of_iso": "2026-12-10T15:45:03Z",
   "struct_loss": {
     "oregon_totals": {
       "res_threatened": 0,
@@ -3467,6 +3467,11 @@
       "date": "2026-12-09",
       "active_fires": 45,
       "acres_burned": 2570.4
+    },
+    {
+      "date": "2026-12-10",
+      "active_fires": 57,
+      "acres_burned": 2954.55
     }
   ],
   "historical_seasons": [
