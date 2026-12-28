@@ -1621,6 +1621,7 @@ function render(pdfs, data) {
   window.__wfData = data;   // exposed so the county-map modal (opened later, on click) can read it
   renderExecSummary(data && data.exec_summary);
   const histByDate = {};
+  ((data && data.historical_data_prior) || []).forEach(r => { histByDate[r.date] = r; });
   if (data && data.historical_data) {
     data.historical_data.forEach(r => { histByDate[r.date] = r; });
   }
