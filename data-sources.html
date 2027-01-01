@@ -103,8 +103,8 @@
       data, and which don't.
     </div>
     <div class="review-badges">
-      <div class="review-badge">Last reviewed: <strong>December 1, 2026</strong></div>
-      <div class="review-badge">Next review: <strong>January 1, 2027</strong></div>
+      <div class="review-badge">Last reviewed: <strong>January 1, 2027</strong></div>
+      <div class="review-badge">Next review: <strong>February 1, 2027</strong></div>
       <div class="review-badge">Reviewed monthly, on the 1st</div>
     </div>
   </div>
@@ -141,7 +141,7 @@
           <td class="left"><strong>Oregon OEM evacuation zones</strong></td>
           <td class="left">Evacuation levels, zone boundaries, addresses affected</td>
           <td><span class="ai-pill ai-pill-no">No AI Found</span></td>
-          <td class="left">Zones are hand-drawn and maintained by county sheriffs/emergency managers on Esri's ArcGIS platform. Esri's own case study on Oregon OEM describes staff manually assembling map “portfolios” per event — no AI in how zones are determined.</td>
+          <td class="left">Zones are hand-drawn and maintained by county sheriffs/emergency managers on Esri's ArcGIS platform. Esri's own case study on Oregon OEM describes staff manually assembling map “portfolios” per event — no AI in how zones are determined. Many Oregon counties now manage their zones in Genasys software through a state contract. Genasys markets optional AI-powered traffic modeling and zone-analysis features; no evidence was found that Oregon agencies use them to set zones or evacuation levels.</td>
         </tr>
         <tr>
           <td class="left"><strong>Census TIGERweb (ZCTA boundaries)</strong></td>
@@ -153,7 +153,7 @@
           <td class="left"><strong>Open-Meteo</strong></td>
           <td class="left">Daily temp/wind/gust forecast, hourly humidity</td>
           <td><span class="ai-pill ai-pill-no">No AI Found</span></td>
-          <td class="left">This pipeline requests Open-Meteo's default model blend, which for the US resolves mainly to physics-based NWP (GFS / NOAA's National Blend of Models). Open-Meteo separately offers ECMWF's AIFS — an actual AI forecast model — as an optional endpoint, but this pipeline doesn't select it.</td>
+          <td class="left">This pipeline requests Open-Meteo's default model blend, which its documentation describes as a global backbone of DWD ICON, NOAA GFS and ECMWF IFS, with NOAA's high-resolution RRFS added for North America — all physics-based models. Open-Meteo separately offers AI forecast models (ECMWF's AIFS and NOAA's AIGFS), but this pipeline doesn't select them.</td>
         </tr>
         <tr>
           <td class="left"><strong>AirNow (EPA)</strong></td>
@@ -201,7 +201,7 @@
           <td class="left"><strong>Local news sites</strong></td>
           <td class="left">Community-resources source (e.g. idahonews.com, elkhornmediagroup.com, argusobserver.com, KTVZ, KATU, KOIN, KPTV, KDRV, OPB, Bend Bulletin, East Oregonian, Baker City Herald, La Grande Observer)</td>
           <td><span class="ai-pill ai-pill-unknown">Unverified</span></td>
-          <td class="left">Mixed and mostly undisclosed. OPB publishes an editorial AI policy (AI may assist with research/transcription; all AI-assisted material is human-verified and disclosed when significant). Bend Bulletin, East Oregonian, Baker City Herald and La Grande Observer are now owned by Carpenter Media Group, which has used AI-generated video news anchors at another of its papers; no AI use found at these specific Oregon titles. No disclosure either way found for the other outlets — flagged as unverified rather than asserted, since AI-assisted drafting is increasingly common in local news.</td>
+          <td class="left">Mixed and mostly undisclosed. OPB publishes an editorial AI policy (AI may assist with research/transcription; all AI-assisted material is human-verified and disclosed when significant). Bend Bulletin, East Oregonian, Baker City Herald and La Grande Observer are now owned by Carpenter Media Group, which has used AI-generated video news anchors at another of its papers; no AI use found at these specific Oregon titles. KPTV's owner, Gray Media, publishes a policy that its original news content is created by humans, with AI allowed as an assisting tool under human oversight. KOIN's owner, Nexstar, requires reporting to be the work of its journalists and any newsroom AI use to be disclosed. No disclosure either way found for the other outlets — flagged as unverified rather than asserted, since AI-assisted drafting is increasingly common in local news.</td>
         </tr>
         <tr>
           <td class="left"><strong>FireRisk.ai</strong></td>
@@ -218,14 +218,14 @@
         <tr>
           <td class="left"><strong>Watch Duty</strong></td>
           <td class="left">Community-resources cross-check (incident links, evacuation updates)</td>
-          <td><span class="ai-pill ai-pill-no">No AI Found</span></td>
-          <td class="left">Nonprofit alert app staffed by people — firefighters, dispatchers and reporters monitoring radio scanners. It states its information is vetted by trained professionals, “not robots or AI.”</td>
+          <td><span class="ai-pill ai-pill-partial">Partial</span></td>
+          <td class="left">Nonprofit alert app staffed by people — active and retired firefighters, dispatchers and reporters monitoring radio scanners. Since 2026 it also uses a Google Gemini tool, announced November 20, 2026, that transcribes fire-radio traffic and flags possible new wildfire dispatches to those reporters. Per Google, Watch Duty's reporters verify an incident before an alert goes out, so AI helps with detection rather than writing the alerts.</td>
         </tr>
         <tr>
           <td class="left"><strong>CurrentWildfires.com</strong></td>
           <td class="left">Community-resources cross-check (containment figures)</td>
-          <td><span class="ai-pill ai-pill-no">No AI Found</span></td>
-          <td class="left">Map built on NASA FIRMS satellite heat detections plus official feeds. It filters out non-wildfire heat sources with a published rule-based method (night detection and radiative power), not machine learning; no AI use disclosed.</td>
+          <td><span class="ai-pill ai-pill-partial">Partial</span></td>
+          <td class="left">Map built on NASA FIRMS satellite heat detections plus official feeds, filtered with a published rule-based method (night detection and radiative power), not machine learning. However, its methodology page states that the plain-language summary on each fire's page is generated with Google Gemini from the site's structured data (location, size, containment, recent growth), and warns those summaries can contain errors. Used only as a secondary cross-check.</td>
         </tr>
         <tr>
           <td class="left"><strong>This report & website</strong></td>
@@ -239,7 +239,7 @@
   </div>
 
   <div class="info-box">
-    <strong style="color:#1a2744;">Bottom line:</strong> Of the 17 external sources and source groups audited, five have confirmed or partial AI involvement: FireRisk.ai, whose fire briefings are AI-generated (used here only as a secondary cross-check); EPA AirNow's forecast layer (not the raw readings this site uses); the WFCA Fire Map's satellite-detection layer (not the IRWIN fire records cross-checked here); the American Red Cross's Clara chatbot (not the shelter database itself); and the OpenStreetMap background map, parts of which are added with AI-assisted, human-reviewed edits. Everything that drives this report's numbers — fire locations, structure data, evacuation zones, ZIP boundaries, weather, and AQI readings — is manually entered or curated, or standard physics-based modeling. Local news outlets remain largely unverified. The one place AI plays a direct role is upstream of all of it: this report and website are built and maintained by an AI assistant.
+    <strong style="color:#1a2744;">Bottom line:</strong> Of the 17 external sources and source groups audited, seven have confirmed or partial AI involvement: FireRisk.ai, whose fire briefings are AI-generated, and CurrentWildfires.com, whose per-fire summaries are AI-generated (both used here only as secondary cross-checks); Watch Duty, which uses AI to transcribe fire radio for its human reporters; EPA AirNow's forecast layer (not the raw readings this site uses); the WFCA Fire Map's satellite-detection layer (not the IRWIN fire records cross-checked here); the American Red Cross's Clara chatbot (not the shelter database itself); and the OpenStreetMap background map, parts of which are added with AI-assisted, human-reviewed edits. Everything that drives this report's numbers — fire locations, structure data, evacuation zones, ZIP boundaries, weather, and AQI readings — is manually entered or curated, or standard physics-based modeling. Local news outlets remain largely unverified. The one place AI plays a direct role is upstream of all of it: this report and website are built and maintained by an AI assistant.
   </div>
 </main>
 

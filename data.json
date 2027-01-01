@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-31",
-  "report_time": "8:11 AM PST",
-  "report_time_iso": "2026-12-31T16:11:28Z",
-  "current_active_fires": 46,
-  "current_acres_burned": 2774.55,
-  "current_report_time": "8:11 AM PST",
-  "current_report_time_iso": "2026-12-31T16:11:28Z",
+  "last_updated": "2027-01-01",
+  "report_time": "8:12 AM PST",
+  "report_time_iso": "2027-01-01T16:12:53Z",
+  "current_active_fires": 45,
+  "current_acres_burned": 3190.55,
+  "current_report_time": "8:12 AM PST",
+  "current_report_time_iso": "2027-01-01T16:12:53Z",
   "change_vs_prior_morning": {
-    "prior_date": "2026-12-30",
+    "prior_date": "2026-12-31",
     "active_large_fires": {
       "current": 0,
-      "prior": 1,
-      "delta": -1,
-      "pct": -100.0
+      "prior": 0,
+      "delta": 0,
+      "pct": 0.0
     },
     "active_evac_fires": {
       "current": 0,
@@ -39,31 +39,21 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 44,
-      "delta": 2,
-      "pct": 4.5
+      "current": 45,
+      "prior": 46,
+      "delta": -1,
+      "pct": -2.2
     },
-    "total_acres_ytd": {
-      "current": 2132048.9,
-      "prior": 2132049,
-      "delta": -0.10000000009313226,
-      "pct": -0.0
-    },
-    "structures_lost": {
-      "current": 217,
-      "prior": 217,
-      "delta": 0,
-      "pct": 0.0
-    }
+    "total_acres_ytd": null,
+    "structures_lost": null
   },
   "change_vs_7d_ago": {
-    "prior_date": "2026-12-24",
+    "prior_date": "2026-12-25",
     "active_large_fires": {
       "current": 0,
-      "prior": 1,
-      "delta": -1,
-      "pct": -100.0
+      "prior": 0,
+      "delta": 0,
+      "pct": 0.0
     },
     "active_evac_fires": {
       "current": 0,
@@ -90,30 +80,20 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 15,
-      "delta": 31,
-      "pct": 206.7
+      "current": 45,
+      "prior": 7,
+      "delta": 38,
+      "pct": 542.9
     },
-    "total_acres_ytd": {
-      "current": 2132048.9,
-      "prior": 2132049,
-      "delta": -0.10000000009313226,
-      "pct": -0.0
-    },
-    "structures_lost": {
-      "current": 217,
-      "prior": 217,
-      "delta": 0,
-      "pct": 0.0
-    }
+    "total_acres_ytd": null,
+    "structures_lost": null
   },
   "change_vs_30d_ago": {
-    "prior_date": "2026-12-01",
+    "prior_date": "2026-12-02",
     "active_large_fires": {
       "current": 0,
-      "prior": 4,
-      "delta": -4,
+      "prior": 3,
+      "delta": -3,
       "pct": -100.0
     },
     "active_evac_fires": {
@@ -141,28 +121,17 @@
       "pct": 0.0
     },
     "active_fires": {
-      "current": 46,
-      "prior": 27,
-      "delta": 19,
-      "pct": 70.4
+      "current": 45,
+      "prior": 44,
+      "delta": 1,
+      "pct": 2.3
     },
-    "total_acres_ytd": {
-      "current": 2132048.9,
-      "prior": 2132049,
-      "delta": -0.10000000009313226,
-      "pct": -0.0
-    },
-    "structures_lost": {
-      "current": 217,
-      "prior": 217,
-      "delta": 0,
-      "pct": 0.0
-    }
+    "total_acres_ytd": null,
+    "structures_lost": null
   },
   "trend_history": {
     "active_large_fires": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -192,10 +161,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
-        4,
         3,
         3,
         1,
@@ -225,12 +194,12 @@
         0,
         0,
         1,
+        0,
         0
       ]
     },
     "active_evac_fires": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -260,7 +229,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
         0,
@@ -298,7 +268,6 @@
     },
     "evac_addresses_l1": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -328,7 +297,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
         0,
@@ -366,7 +336,6 @@
     },
     "evac_addresses_l2": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -396,7 +365,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
         0,
@@ -434,7 +404,6 @@
     },
     "evac_addresses_l3": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -464,7 +433,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
         0,
@@ -502,7 +472,6 @@
     },
     "active_fires": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -532,10 +501,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
-        27,
         44,
         46,
         45,
@@ -565,12 +534,12 @@
         5,
         7,
         44,
-        46
+        46,
+        45
       ]
     },
     "total_acres_ytd": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -600,45 +569,45 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132049,
-        2132048.9
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
       ]
     },
     "structures_lost": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -668,52 +637,53 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "values": [
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217,
-        217
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
       ]
     }
   },
   "exec_summary": {
-    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning. Total acres burned by large fires this season stands at 2,132,049, down 0 acres (0.0%) since yesterday morning. The number of active large fires is down 100% (1 \u2192 0) since yesterday morning.",
-    "losses": "This season has recorded 2 fatalities and 217 structures destroyed so far. Structure loss is unchanged since yesterday morning.",
-    "has_loss": true,
-    "closing": "Full details, county-by-county, are in the sections below."
+    "headline": "Total evacuation addresses are holding steady at 0 since yesterday morning.",
+    "losses": "No fatalities or structures destroyed reported this season as of this report.",
+    "has_loss": false,
+    "closing": "Structure loss data reflects incident management team filings and may not yet capture all losses. Consult OSFM news releases and local media for current figures. Full details, county-by-county, are in the sections below."
   },
   "active_large_fires": 0,
-  "total_large_fire_acres": 2132048.9,
-  "structures_lost": 217,
+  "total_large_fire_acres": 0,
+  "structures_lost": 0,
   "evac_triggering_fires": 0,
   "evac_zones": {
     "level3": [],
@@ -724,1203 +694,41 @@
   "evac_addresses_l2": 0,
   "evac_addresses_l3": 0,
   "evac_data_as_of": "7:45 AM PST",
-  "evac_data_as_of_iso": "2026-12-31T15:45:08Z",
+  "evac_data_as_of_iso": "2027-01-01T15:45:07Z",
   "struct_loss": {
     "oregon_totals": {
       "res_threatened": 0,
       "res_damaged": 0,
-      "res_destroyed": 56,
+      "res_destroyed": 0,
       "comm_threatened": 0,
       "comm_damaged": 0,
-      "comm_destroyed": 4,
+      "comm_destroyed": 0,
       "minor_threatened": 0,
       "minor_damaged": 0,
-      "minor_destroyed": 157,
+      "minor_destroyed": 0,
       "unc_threatened": 0,
       "unc_damaged": 0,
       "unc_destroyed": 0,
       "total_threatened": 0,
       "total_damaged": 0,
-      "total_destroyed": 217,
+      "total_destroyed": 0,
       "methodology_note": "Effective 2026-08-01: NWCC structure-loss figures reported as a bare number with no descriptive category text are labeled Uncategorized rather than assumed Residential. Data before this date used the prior assume-Residential convention and has not been retroactively revised. Reconciliation note (updated 2026-11-13): Statewide residence totals are reconciled to the Northwest Interagency Coordination Center (NWCC) season figure of 56 homes destroyed (as reported by OPB on 10/24, and by Reuters/Statesman Journal on 9/30 as 56 homes, 4 commercial, 157 minor structures). NWCC has not published a per-fire breakdown. To match its totals, this report counts every individual fire's reported losses, including fires inside the Rowe Creek and Hay Creek complexes, plus the residences each complex reported at complex level (Rowe Creek 9, Hay Creek 1). Those complex-level and child-fire residence counts may overlap (for example, Rowe Creek's 9 may already include 0445 Crosswhite's 4), so the per-fire breakdown here is an approximation; the statewide total follows NWCC. Grasshopper is still shown at 9 residences and 26 other structures, the highest figure NWCC reported; NWCC's live feed now shows 8 and 25. Porcupine Ridge's 11 structures were reported without a category and are counted as minor. The Oregon State Fire Marshal counts primary residences only, so its figures may differ.",
-      "nwcc_stale_hours": 312.4,
+      "nwcc_stale_hours": 336.4,
       "nwcc_fetched_at": "2026-12-18T15:45:02.000Z",
-      "staleness_note": "Data currency notice: the NWCC structure-loss source feed has not refreshed since 2026-12-18T15:45:02.000Z (312 hours old). Figures above reflect that last successful snapshot and may not include subsequent NWCC updates."
+      "staleness_note": "Data currency notice: the NWCC structure-loss source feed has not refreshed since 2026-12-18T15:45:02.000Z (336 hours old). Figures above reflect that last successful snapshot and may not include subsequent NWCC updates."
     }
   },
-  "county_structure_data": [
+  "county_structure_data": [],
+  "county_acres_map": {},
+  "county_structures_map": {},
+  "historical_data": [
     {
-      "county": "Harney",
-      "acres": 537775.0,
-      "res": 2,
-      "comm": 2,
-      "other": 7,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Coleman Creek",
-          "acres": 308863,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Second Flat",
-          "acres": 105854,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 2,
-          "comm": 0,
-          "other": 5,
-          "unc": 0
-        },
-        {
-          "name": "Bald Mountain",
-          "acres": 76443,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 2,
-          "unc": 0
-        },
-        {
-          "name": "Jackass Butte",
-          "acres": 24724,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 2,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Stubble",
-          "acres": 15673,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Egypt",
-          "acres": 4553,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Hoop",
-          "acres": 960,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "2680 - Diamond Craters",
-          "acres": 705,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Wheeler",
-      "acres": 447594.6,
-      "res": 17,
-      "comm": 0,
-      "other": 22,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "ROWE CREEK COMPLEX",
-          "acres": 373929,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 13,
-          "comm": 0,
-          "other": 21,
-          "unc": 0
-        },
-        {
-          "name": "0587 SHINGLE",
-          "acres": 73183,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 4,
-          "comm": 0,
-          "other": 1,
-          "unc": 0
-        },
-        {
-          "name": "0722 ROSENBAUM",
-          "acres": 483,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Malheur",
-      "acres": 270899.7,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "BIG GRASS",
-          "acres": 186809,
-          "acres_total": 578637,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "HAT",
-          "acres": 42122,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "MUSTANG",
-          "acres": 13379,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "COW CAMP COMPLEX",
-          "acres": 8044,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "LYTLE",
-          "acres": 6052,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "MITCHELL SPRINGS",
-          "acres": 5444,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "CROWLEY",
-          "acres": 5000,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Butterfield Spring Fire",
-          "acres": 2750,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "WHISKEY",
-          "acres": 999,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "GOOSE",
-          "acres": 300,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "AIRPORT",
-          "acres": 0,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Jefferson",
-      "acres": 206703.0,
-      "res": 12,
-      "comm": 0,
-      "other": 25,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "BREWER",
-          "acres": 70821,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 4,
-          "comm": 0,
-          "other": 18,
-          "unc": 0
-        },
-        {
-          "name": "Bench",
-          "acres": 67071,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 6,
-          "comm": 0,
-          "other": 7,
-          "unc": 0
-        },
-        {
-          "name": "0494 AKAWA BUTTE",
-          "acres": 27491,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 2,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0512 BOX SPRINGS",
-          "acres": 21432,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Beachcomb",
-          "acres": 13648,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0579 TEN MILE",
-          "acres": 4834,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0658 ROUND BUTTE",
-          "acres": 1163,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0927 PROSPECT",
-          "acres": 243,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Gilliam",
-      "acres": 201822.0,
-      "res": 3,
-      "comm": 0,
-      "other": 16,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "HAY CREEK COMPLEX",
-          "acres": 200292,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 3,
-          "comm": 0,
-          "other": 16,
-          "unc": 0
-        },
-        {
-          "name": "518 SULLY",
-          "acres": 640,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0246 RHEA",
-          "acres": 450,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0366 CEDAR",
-          "acres": 440,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Baker",
-      "acres": 119278.0,
-      "res": 3,
-      "comm": 0,
-      "other": 6,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "FOX",
-          "acres": 78903,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 3,
-          "comm": 0,
-          "other": 5,
-          "unc": 0
-        },
-        {
-          "name": "POWDER RIVER",
-          "acres": 21088,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "McCulley",
-          "acres": 13604,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 1,
-          "unc": 0
-        },
-        {
-          "name": "Anthony",
-          "acres": 2584,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "FRONTAGE",
-          "acres": 1938,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Bob Creek",
-          "acres": 851,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "North Pole",
-          "acres": 310,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Wasco",
-      "acres": 97676.0,
-      "res": 9,
-      "comm": 0,
-      "other": 26,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Grasshopper",
-          "acres": 93972,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 9,
-          "comm": 0,
-          "other": 26,
-          "unc": 0
-        },
-        {
-          "name": "0231 ZEN",
-          "acres": 1634,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0380 ANTELOPE CREEK",
-          "acres": 1347,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "8 MILE",
-          "acres": 532,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0586",
-          "acres": 191,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Umatilla",
-      "acres": 77328.0,
-      "res": 6,
-      "comm": 2,
-      "other": 41,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Hagen",
-          "acres": 61380,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Lower Dry Creek Mutual Aid",
-          "acres": 8096,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 6,
-          "comm": 2,
-          "other": 40,
-          "unc": 0
-        },
-        {
-          "name": "North Cayuse",
-          "acres": 4887,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 1,
-          "unc": 0
-        },
-        {
-          "name": "Old Emigrant",
-          "acres": 1495,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Horse Ridge",
-          "acres": 860,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Cable Creek",
-          "acres": 610,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Klamath",
-      "acres": 55381.0,
-      "res": 1,
-      "comm": 0,
-      "other": 6,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "286 Wrights Spring",
-          "acres": 55134,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 1,
-          "comm": 0,
-          "other": 6,
-          "unc": 0
-        },
-        {
-          "name": "Loveless",
-          "acres": 247,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Crook",
-      "acres": 47654.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "0497 HENRY",
-          "acres": 29844,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0500 COYOTE",
-          "acres": 17460,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0496",
-          "acres": 350,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Wallowa",
-      "acres": 18050.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "INC 302",
-          "acres": 9656,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Eggo",
-          "acres": 4225,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Burnt Creek",
-          "acres": 4169,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Jackson",
-      "acres": 16212.0,
-      "res": 1,
-      "comm": 0,
-      "other": 6,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "E Evans Creek Rd 18000",
-          "acres": 15580,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 1,
-          "comm": 0,
-          "other": 6,
-          "unc": 0
-        },
-        {
-          "name": "I5 MM 51 NB",
-          "acres": 573,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Blackwell Rd 8087",
-          "acres": 48,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "HILT",
-          "acres": 10,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "PP# 342802 UPPER APPLEGATE RD",
-          "acres": 1,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Clackamas",
-      "acres": 14193.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "AUSTIN",
-          "acres": 12888,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Austin Non-Stat",
-          "acres": 1000,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "THE NARROWS",
-          "acres": 305,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Grant",
-      "acres": 9683.0,
-      "res": 1,
-      "comm": 0,
-      "other": 2,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "BOLOGNA",
-          "acres": 4436,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 1,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Olive Butte",
-          "acres": 3092,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Salmon",
-          "acres": 1433,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 2,
-          "unc": 0
-        },
-        {
-          "name": "COTTONWOOD",
-          "acres": 722,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Lake",
-      "acres": 3728.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Sycan",
-          "acres": 2500,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Picture Rock",
-          "acres": 1228,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Douglas",
-      "acres": 3615.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Castle",
-          "acres": 3615,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Deschutes",
-      "acres": 2918.5,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "PINE MOUNTAIN",
-          "acres": 2589,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0685 HIDDEN FOREST",
-          "acres": 297,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "0384 COYNER",
-          "acres": 20,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Riverview Fire",
-          "acres": 12,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Morrow",
-      "acres": 1300.0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Ruggs",
-          "acres": 1300,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Union",
-      "acres": 138.1,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Middle Ridge",
-          "acres": 138,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        },
-        {
-          "name": "Round",
-          "acres": 0,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Josephine",
-      "acres": 100.0,
-      "res": 1,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "I5 MM 57 NB",
-          "acres": 100,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 1,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
-    },
-    {
-      "county": "Linn",
-      "acres": 0,
-      "res": 0,
-      "comm": 0,
-      "other": 0,
-      "unc": 0,
-      "fires": [
-        {
-          "name": "Riverside OSFM Support",
-          "acres": 0,
-          "acres_total": null,
-          "status": "Contained",
-          "res": 0,
-          "comm": 0,
-          "other": 0,
-          "unc": 0
-        }
-      ]
+      "date": "2027-01-01",
+      "active_fires": 45,
+      "acres_burned": 3190.55
     }
   ],
-  "county_acres_map": {
-    "Malheur": 270899.7,
-    "Harney": 537775.0,
-    "Wasco": 97676.0,
-    "Baker": 119278.0,
-    "Wheeler": 447594.6,
-    "Jefferson": 206703.0,
-    "Umatilla": 77328.0,
-    "Klamath": 55381.0,
-    "Crook": 47654.0,
-    "Jackson": 16212.0,
-    "Clackamas": 14193.0,
-    "Wallowa": 18050.0,
-    "Grant": 9683.0,
-    "Douglas": 3615.0,
-    "Deschutes": 2918.5,
-    "Lake": 3728.0,
-    "Morrow": 1300.0,
-    "Gilliam": 201822.0,
-    "Union": 138.1,
-    "Josephine": 100.0
-  },
-  "county_structures_map": {
-    "Harney": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 11,
-      "fires": [
-        "Bald Mountain",
-        "Jackass Butte",
-        "Second Flat"
-      ]
-    },
-    "Wasco": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 35,
-      "fires": [
-        "Grasshopper"
-      ]
-    },
-    "Baker": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 9,
-      "fires": [
-        "FOX",
-        "McCulley"
-      ]
-    },
-    "Wheeler": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 39,
-      "fires": [
-        "0587 SHINGLE",
-        "ROWE CREEK COMPLEX"
-      ]
-    },
-    "Jefferson": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 37,
-      "fires": [
-        "0494 AKAWA BUTTE",
-        "BREWER",
-        "Bench"
-      ]
-    },
-    "Umatilla": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 49,
-      "fires": [
-        "Lower Dry Creek Mutual Aid",
-        "North Cayuse"
-      ]
-    },
-    "Klamath": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 7,
-      "fires": [
-        "286 Wrights Spring"
-      ]
-    },
-    "Jackson": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 7,
-      "fires": [
-        "E Evans Creek Rd 18000"
-      ]
-    },
-    "Grant": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 3,
-      "fires": [
-        "BOLOGNA",
-        "Salmon"
-      ]
-    },
-    "Gilliam": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 19,
-      "fires": [
-        "HAY CREEK COMPLEX"
-      ]
-    },
-    "Josephine": {
-      "threatened": 0,
-      "damaged": 0,
-      "destroyed": 1,
-      "fires": [
-        "I5 MM 57 NB"
-      ]
-    }
-  },
-  "historical_data": [
+  "historical_data_prior": [
     {
       "date": "2026-01-01",
       "active_fires": 1,
@@ -3582,8 +2390,17 @@
       "acres_burned": 2774.55
     }
   ],
-  "historical_data_prior": [],
   "historical_seasons": [
+    {
+      "year": 2027,
+      "total_fires": 0,
+      "total_acres": 0,
+      "total_structures_destroyed": 0,
+      "fatalities": 0,
+      "injuries": 0,
+      "largest_fire": null,
+      "notable_fires": []
+    },
     {
       "year": 2026,
       "total_fires": 84,
@@ -4106,1491 +2923,5 @@
       "should_update": true
     }
   },
-  "map_fires": [
-    {
-      "name": "BIG GRASS",
-      "county": "Malheur",
-      "lat": 42.6292,
-      "lon": -117.335,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 578637.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0445 CROSSWHITE",
-      "county": "Wheeler",
-      "lat": 44.803333,
-      "lon": -120.199167,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 342923.0,
-      "structures_lost_res": 4,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 21,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "Coleman Creek",
-      "county": "Harney",
-      "lat": 43.558834,
-      "lon": -118.381211,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 308863.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Second Flat",
-      "county": "Harney",
-      "lat": 43.608667,
-      "lon": -119.439167,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 105854.0,
-      "structures_lost_res": 2,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 5,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Grasshopper",
-      "county": "Wasco",
-      "lat": 45.242462,
-      "lon": -121.537304,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 93972.0,
-      "structures_lost_res": 9,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 26,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0449 PORCUPINE RIDGE",
-      "county": "Gilliam",
-      "lat": 45.18894,
-      "lon": -120.350257,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 79200.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 11,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "FOX",
-      "county": "Baker",
-      "lat": 44.499486,
-      "lon": -117.216225,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 78903.0,
-      "structures_lost_res": 3,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 5,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Bald Mountain",
-      "county": "Harney",
-      "lat": 43.008654,
-      "lon": -118.474392,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 76443.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 2,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0587 SHINGLE",
-      "county": "Wheeler",
-      "lat": 44.468573,
-      "lon": -119.895767,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 73183.0,
-      "structures_lost_res": 4,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 1,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "BREWER",
-      "county": "Jefferson",
-      "lat": 44.588568,
-      "lon": -120.907094,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 70821.0,
-      "structures_lost_res": 4,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 18,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Bench",
-      "county": "Jefferson",
-      "lat": 44.631778,
-      "lon": -121.350222,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 67071.0,
-      "structures_lost_res": 6,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 7,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Hagen",
-      "county": "Umatilla",
-      "lat": 45.707,
-      "lon": -118.269,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 61380.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "286 Wrights Spring",
-      "county": "Klamath",
-      "lat": 42.436163,
-      "lon": -121.751126,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 55134.0,
-      "structures_lost_res": 1,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 6,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "HOAG (0476)",
-      "county": "Gilliam",
-      "lat": 45.585568,
-      "lon": -120.383722,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 50224.0,
-      "structures_lost_res": 2,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 5,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "0567",
-      "county": "Wasco",
-      "lat": 45.055916,
-      "lon": -120.683617,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 43818.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "HAT",
-      "county": "Malheur",
-      "lat": 43.28,
-      "lon": -118.16,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 42122.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0497 HENRY",
-      "county": "Crook",
-      "lat": 44.097222,
-      "lon": -119.952351,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 29844.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0494 AKAWA BUTTE",
-      "county": "Jefferson",
-      "lat": 44.501797,
-      "lon": -121.442875,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 27491.0,
-      "structures_lost_res": 2,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Jackass Butte",
-      "county": "Harney",
-      "lat": 43.045,
-      "lon": -118.955667,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 24724.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 2,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0512 BOX SPRINGS",
-      "county": "Jefferson",
-      "lat": 44.635333,
-      "lon": -120.4985,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 21432.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "POWDER RIVER",
-      "county": "Baker",
-      "lat": 44.754699,
-      "lon": -117.274933,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 21088.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0500 COYOTE",
-      "county": "Crook",
-      "lat": 44.063333,
-      "lon": -120.549833,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 17460.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Stubble",
-      "county": "Harney",
-      "lat": 43.18,
-      "lon": -118.92,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 15673.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0584 COTTONWOOD",
-      "county": "Gilliam",
-      "lat": 45.453167,
-      "lon": -120.427583,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 15658.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "E Evans Creek Rd 18000",
-      "county": "Jackson",
-      "lat": 42.60395,
-      "lon": -123.00183333,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 15580.0,
-      "structures_lost_res": 1,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 6,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Beachcomb",
-      "county": "Jefferson",
-      "lat": 44.695278,
-      "lon": -121.404444,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 13648.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "McCulley",
-      "county": "Baker",
-      "lat": 44.827902,
-      "lon": -118.280776,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 13604.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 1,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "MUSTANG",
-      "county": "Malheur",
-      "lat": 42.856002,
-      "lon": -117.520924,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 13379.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "AUSTIN",
-      "county": "Clackamas",
-      "lat": 45.03,
-      "lon": -121.96,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 12888.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0460 HOPKIN",
-      "county": "Gilliam",
-      "lat": 45.336333,
-      "lon": -120.24295,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 11366.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "INC 302",
-      "county": "Wallowa",
-      "lat": 45.975728,
-      "lon": -118.007951,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 9656.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0485",
-      "county": "Wasco",
-      "lat": 44.894667,
-      "lon": -120.87,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 9170.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "Lower Dry Creek Mutual Aid",
-      "county": "Umatilla",
-      "lat": 45.89477,
-      "lon": -118.416733,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 8096.0,
-      "structures_lost_res": 6,
-      "structures_lost_comm": 2,
-      "structures_lost_other": 40,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "COW",
-      "county": "Malheur",
-      "lat": 44.361667,
-      "lon": -117.5103,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 7723.79,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "COW CAMP COMPLEX",
-      "cpx_total_acres": 10345.4
-    },
-    {
-      "name": "0450 COVE CREEK",
-      "county": "Wheeler",
-      "lat": 44.88679,
-      "lon": -120.336253,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 7208.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "0446 CAMEL HUMP",
-      "county": "Wheeler",
-      "lat": 44.761667,
-      "lon": -120.052,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 6789.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "LYTLE",
-      "county": "Malheur",
-      "lat": 43.960372,
-      "lon": -117.210388,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 6052.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "MITCHELL SPRINGS",
-      "county": "Malheur",
-      "lat": 42.20644,
-      "lon": -117.78717,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 5444.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "CROWLEY",
-      "county": "Malheur",
-      "lat": 43.300864,
-      "lon": -117.806568,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 5000.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "North Cayuse",
-      "county": "Umatilla",
-      "lat": 45.688538,
-      "lon": -118.5985,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 4887.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 1,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0579 TEN MILE",
-      "county": "Jefferson",
-      "lat": 44.803196,
-      "lon": -121.063671,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 4834.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Egypt",
-      "county": "Harney",
-      "lat": 43.727167,
-      "lon": -119.468417,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 4553.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "BOLOGNA",
-      "county": "Grant",
-      "lat": 44.860229,
-      "lon": -119.576973,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 4436.0,
-      "structures_lost_res": 1,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Eggo",
-      "county": "Wallowa",
-      "lat": 45.596919,
-      "lon": -117.112607,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 4225.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Burnt Creek",
-      "county": "Wallowa",
-      "lat": 45.76802,
-      "lon": -117.25321,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 4169.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Castle",
-      "county": "Douglas",
-      "lat": 43.111333,
-      "lon": -122.566,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 3615.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Olive Butte",
-      "county": "Grant",
-      "lat": 44.746208,
-      "lon": -118.449893,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 3092.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Butterfield Spring Fire",
-      "county": "Malheur",
-      "lat": 44.0,
-      "lon": -117.05,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 2750.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "PINE MOUNTAIN",
-      "county": "Deschutes",
-      "lat": 43.810294,
-      "lon": -120.917759,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 2589.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Anthony",
-      "county": "Baker",
-      "lat": 44.992651,
-      "lon": -118.099469,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 2584.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Sycan",
-      "county": "Lake",
-      "lat": 42.855515,
-      "lon": -121.14383,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 2500.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0432",
-      "county": "Wasco",
-      "lat": 45.0036,
-      "lon": -120.752,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 2183.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "0611",
-      "county": "Crook",
-      "lat": 44.440624,
-      "lon": -120.696424,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 2136.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "188",
-      "county": "Malheur",
-      "lat": 44.352533,
-      "lon": -117.621967,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 1999.98,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "COW CAMP COMPLEX",
-      "cpx_total_acres": 10345.4
-    },
-    {
-      "name": "FRONTAGE",
-      "county": "Baker",
-      "lat": 44.304831,
-      "lon": -117.232704,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 1938.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0502",
-      "county": "Wheeler",
-      "lat": 44.829331,
-      "lon": -120.297013,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 1816.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "0231 ZEN",
-      "county": "Wasco",
-      "lat": 44.85604,
-      "lon": -120.44317,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 1634.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Old Emigrant",
-      "county": "Umatilla",
-      "lat": 45.600122,
-      "lon": -118.62366,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1495.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Salmon",
-      "county": "Grant",
-      "lat": 44.713292,
-      "lon": -118.536644,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1433.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 2,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0380 ANTELOPE CREEK",
-      "county": "Wasco",
-      "lat": 44.927454,
-      "lon": -120.722447,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1347.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Ruggs",
-      "county": "Morrow",
-      "lat": 45.253405,
-      "lon": -119.69069,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 1300.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Picture Rock",
-      "county": "Lake",
-      "lat": 43.012952,
-      "lon": -120.771412,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1228.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0658 ROUND BUTTE",
-      "county": "Jefferson",
-      "lat": 44.611587,
-      "lon": -121.238963,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1163.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Austin Non-Stat",
-      "county": "Clackamas",
-      "lat": 45.02547389,
-      "lon": -121.95492317,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1000.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "WHISKEY",
-      "county": "Malheur",
-      "lat": 43.355809,
-      "lon": -118.187393,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 999.3,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Hoop",
-      "county": "Harney",
-      "lat": 42.6736,
-      "lon": -118.6947,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 960.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Horse Ridge",
-      "county": "Umatilla",
-      "lat": 45.543054,
-      "lon": -118.335458,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 860.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Bob Creek",
-      "county": "Baker",
-      "lat": 44.9956,
-      "lon": -116.8869,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 851.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0501 PAT'S CABIN",
-      "county": "Wheeler",
-      "lat": 44.744019,
-      "lon": -120.356115,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 772.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "COTTONWOOD",
-      "county": "Grant",
-      "lat": 44.629062,
-      "lon": -119.379441,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 722.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "2680 - Diamond Craters",
-      "county": "Harney",
-      "lat": 43.110173,
-      "lon": -118.789957,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 705.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "518 SULLY",
-      "county": "Gilliam",
-      "lat": 45.75568,
-      "lon": -120.030369,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 640.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Cable Creek",
-      "county": "Umatilla",
-      "lat": 45.134003,
-      "lon": -118.807271,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 610.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "I5 MM 51 NB",
-      "county": "Jackson",
-      "lat": 42.4217473,
-      "lon": -123.20677425,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 573.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "8 MILE",
-      "county": "Wasco",
-      "lat": 45.462631,
-      "lon": -121.245917,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 532.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0722 ROSENBAUM",
-      "county": "Wheeler",
-      "lat": 44.844135,
-      "lon": -120.043702,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 483.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0246 RHEA",
-      "county": "Gilliam",
-      "lat": 45.721667,
-      "lon": -120.028117,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 450.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0366 CEDAR",
-      "county": "Gilliam",
-      "lat": 45.632852,
-      "lon": -120.167974,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 440.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0489 PARRISH",
-      "county": "Wheeler",
-      "lat": 44.77574,
-      "lon": -119.826947,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 404.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "ROWE CREEK COMPLEX",
-      "cpx_total_acres": 373927.1
-    },
-    {
-      "name": "0496",
-      "county": "Crook",
-      "lat": 44.005081,
-      "lon": -120.019798,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 350.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "BROGAN CANYON",
-      "county": "Malheur",
-      "lat": 44.275156,
-      "lon": -117.609243,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 319.64,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "COW CAMP COMPLEX",
-      "cpx_total_acres": 10345.4
-    },
-    {
-      "name": "North Pole",
-      "county": "Baker",
-      "lat": 44.845167,
-      "lon": -118.196467,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 310.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "THE NARROWS",
-      "county": "Clackamas",
-      "lat": 45.146901,
-      "lon": -122.093611,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 305.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "GOOSE",
-      "county": "Malheur",
-      "lat": 42.965833,
-      "lon": -117.268,
-      "status": "Contained",
-      "triggered_evacuation": false,
-      "acres": 300.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0685 HIDDEN FOREST",
-      "county": "Deschutes",
-      "lat": 44.004942,
-      "lon": -121.143622,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 297.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Loveless",
-      "county": "Klamath",
-      "lat": 42.541323,
-      "lon": -121.385368,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 247.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0927 PROSPECT",
-      "county": "Jefferson",
-      "lat": 44.542127,
-      "lon": -121.380148,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 243.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0586",
-      "county": "Wasco",
-      "lat": 44.836667,
-      "lon": -120.9985,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 191.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Middle Ridge",
-      "county": "Union",
-      "lat": 45.712016,
-      "lon": -117.932463,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 138.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "I5 MM 57 NB",
-      "county": "Josephine",
-      "lat": 42.44636667,
-      "lon": -123.29588333,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 100.0,
-      "structures_lost_res": 1,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Blackwell Rd 8087",
-      "county": "Jackson",
-      "lat": 42.41786667,
-      "lon": -122.96661667,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 48.2,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0384 COYNER",
-      "county": "Deschutes",
-      "lat": 44.317913,
-      "lon": -121.218767,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 20.5,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Riverview Fire",
-      "county": "Deschutes",
-      "lat": null,
-      "lon": null,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 12,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "HILT",
-      "county": "Jackson",
-      "lat": 42.004946,
-      "lon": -122.646264,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 9.8,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "PP# 342802 UPPER APPLEGATE RD",
-      "county": "Jackson",
-      "lat": 42.22611667,
-      "lon": -123.0478,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 1.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "0480 WILCOX",
-      "county": "Sherman",
-      "lat": 45.119131,
-      "lon": -120.575101,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 0.5,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": "HAY CREEK COMPLEX",
-      "cpx_total_acres": 200292.0
-    },
-    {
-      "name": "AIRPORT",
-      "county": "Malheur",
-      "lat": 42.95105,
-      "lon": -117.28649,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 0.1,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Round",
-      "county": "Union",
-      "lat": 45.00825,
-      "lon": -118.32265,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 0.1,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    },
-    {
-      "name": "Riverside OSFM Support",
-      "county": "Linn",
-      "lat": null,
-      "lon": null,
-      "status": "Contained",
-      "triggered_evacuation": true,
-      "acres": 0.0,
-      "structures_lost_res": 0,
-      "structures_lost_comm": 0,
-      "structures_lost_other": 0,
-      "structures_lost_unc": 0,
-      "cpx_name": null,
-      "cpx_total_acres": null
-    }
-  ]
+  "map_fires": []
 }
